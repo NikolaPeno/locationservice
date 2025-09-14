@@ -1,0 +1,32 @@
+/* lib/styles.css */
+:root {
+  --bg: #0f172a;
+  --card: #111827;
+  --text: #e5e7eb;
+  --muted: #9ca3af;
+  --primary: #60a5fa;
+  --accent: #34d399;
+  --danger: #f87171;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Noto Sans', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', Arial, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'; background: var(--bg); color: var(--text); }
+.container { max-width: 1100px; margin: 0 auto; padding: 1rem; }
+.site-header, .site-footer { background: #0b1220; border-bottom: 1px solid #1f2937; }
+.site-header h1 { margin: 0; font-size: 1.3rem; }
+nav a { color: var(--text); margin-right: .8rem; text-decoration: none; padding: .4rem .6rem; border-radius: .6rem; }
+nav a:hover { background: #1f2937; }
+.welcome { margin-right: .8rem; color: var(--muted); }
+.card { background: var(--card); padding: 1rem; border-radius: 1rem; box-shadow: 0 10px 20px rgba(0,0,0,.2); margin-bottom: 1rem; }
+.btn { display: inline-block; padding: .5rem .8rem; border-radius: .6rem; text-decoration: none; border: 1px solid #1f2937; background: #111827; color: var(--text); }
+.btn.primary { border-color: var(--primary); }
+.btn.danger { border-color: var(--danger); color: #fecaca; }
+.btn:hover { filter: brightness(1.2); }
+input, select, textarea { width: 100%; padding: .6rem; border-radius: .5rem; border: 1px solid #334155; background: #0b1324; color: var(--text); }
+label { display: block; margin: .6rem 0 .3rem; }
+.table { width: 100%; border-collapse: collapse; }
+.table th, .table td { border-bottom: 1px solid #1f2937; padding: .6rem; text-align: left; }
+.badge { padding: .2rem .5rem; border-radius: .5rem; background: #1f2937; border: 1px solid #374151; color: var(--muted); }
+.map { height: 520px; border-radius: 1rem; overflow: hidden; border: 1px solid #1f2937; }
+.form-actions { display: flex; gap: .5rem; margin-top: .8rem; }
+.error { color: var(--danger); font-size: .9rem; }
+.success { color: var(--accent); font-size: .9rem; }
